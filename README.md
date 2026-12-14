@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,cpp,java,python" alt="Langs" />
+    <img src="https://skillicons.dev/icons?i=rust,cpp,lua,java,python" alt="Langs" />
   </a>
 </p>
 <p align="center">
